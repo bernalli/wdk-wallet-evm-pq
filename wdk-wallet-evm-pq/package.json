@@ -1,0 +1,56 @@
+{
+  "name": "@glaux-eth/wdk-wallet-evm-pq",
+  "version": "0.3.1",
+  "private": true,
+  "description": "Testnet WDK wallet for Safe owners using SLH-DSA-SHA2-128s.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "bare": "./bare.js",
+      "default": "./src/index.mjs"
+    },
+    "./package": {
+      "default": "./package.json"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "types",
+    "bare.js",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=22.3.0"
+  },
+  "sideEffects": [
+    "./bare.js"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "lint": "standard \"src/**/*.mjs\" \"test/*.mjs\" && node --check bare.js && tsc --noEmit --strict --module nodenext --moduleResolution nodenext --target es2022 types/index.d.ts test/types.mts"
+  },
+  "types": "./types/index.d.ts",
+  "standard": {
+    "ignore": [
+      "bare.js"
+    ]
+  },
+  "dependencies": {
+    "@tetherto/wdk-wallet": "1.0.0-beta.28",
+    "@noble/hashes": "^1.8.0",
+    "bare-wdk-runtime": "^3.0.2",
+    "bare-structured-clone": "^2.0.1"
+  },
+  "devDependencies": {
+    "@tetherto/wdk": "1.0.0-beta.24",
+    "@tetherto/wdk-policies": "1.0.0-beta.3",
+    "standard": "^17.1.2",
+    "typescript": "^5.8.3"
+  }
+}

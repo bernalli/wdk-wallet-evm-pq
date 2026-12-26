@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install and test wdk-wallet-evm-pq
+        working-directory: wdk-wallet-evm-pq
+        run: |
+          npm install
+          npm run lint
+          npm test
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.7.1
+      - name: Test wdk-safe-erc7913-owner (Prague and Osaka)
+        working-directory: wdk-safe-erc7913-owner
+        run: |
+          forge test
+          FOUNDRY_CONFIG=foundry.osaka.toml forge test
