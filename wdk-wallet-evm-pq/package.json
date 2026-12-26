@@ -43,7 +43,7 @@
   },
   "dependencies": {
     "@tetherto/wdk-wallet": "1.0.0-beta.28",
-    "@noble/hashes": "^1.8.0",
+    "@noble/hashes": "^2.5.1",
     "bare-wdk-runtime": "^3.0.2",
     "bare-structured-clone": "^2.0.1"
   },
