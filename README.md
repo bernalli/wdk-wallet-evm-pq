@@ -31,17 +31,13 @@ FOUNDRY_CONFIG=foundry.osaka.toml forge test --offline
 ## Licensing
 
 - All original JavaScript, TypeScript, and Solidity source files in both `wdk-wallet-evm-pq/` and `wdk-safe-erc7913-owner/` are licensed under **MIT** (see root `LICENSE` and per-package `LICENSE` files).
-- Pre-compiled Safe v1.5.0 test binaries under `wdk-safe-erc7913-owner/test/fixtures/safe-1.5.0/` are third-party **LGPL-3.0-only** test fixtures accompanied by `LGPL-3.0.txt` and `GPL-3.0.txt` in that directory.
-
-## Attribution
-
-AI tools assisted with implementation and review.
-
-## Security & Contact
-
-Report security issues privately to `glaux-eth@protonmail.com` (see [SECURITY.md](SECURITY.md)).
+- Pre-compiled Safe v1.5.0 test binaries under `wdk-safe-erc7913-owner/test/fixtures/safe-1.5.0/` are third-party **LGPL-3.0-only** test fixtures accompanied by `LICENSE` (LGPL-3.0-only) and `GPL-3.0.txt` in that directory.
 
 ## Attribution
 
 Author: Samuele Martinalli ([@bernalli](https://github.com/bernalli)).
 AI tools assisted with implementation and review.
+
+## Security & Contact
+
+Report security issues privately to `glaux-eth@protonmail.com` (see [SECURITY.md](SECURITY.md)).
