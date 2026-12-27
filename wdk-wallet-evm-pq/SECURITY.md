@@ -4,7 +4,7 @@
 
 ## Reporting
 
-Email `glaux-eth@protonmail.com`. Do not open a public issue for a vulnerability. Include the version or commit, the affected function, the impact, and a minimal reproduction. Use throwaway keys and never send a real seed phrase or secret key.
+Email `bernalli@proton.me`. Do not open a public issue for a vulnerability. Include the version or commit, the affected function, the impact, and a minimal reproduction. Use throwaway keys and never send a real seed phrase or secret key.
 
 ## Scope
 
