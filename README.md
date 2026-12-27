@@ -40,4 +40,4 @@ AI tools assisted with implementation and review.
 
 ## Security & Contact
 
-Report security issues privately to `glaux-eth@protonmail.com` (see [SECURITY.md](SECURITY.md)).
+Report security issues privately to `bernalli@proton.me` (see [SECURITY.md](SECURITY.md)).

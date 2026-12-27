@@ -4,7 +4,7 @@
 
 ## Reporting
 
-Email `glaux-eth@protonmail.com`. Do not open a public issue for a vulnerability. Include the commit, the affected function, the impact, and a minimal reproduction, such as a Foundry test. Use throwaway keys.
+Email `bernalli@proton.me`. Do not open a public issue for a vulnerability. Include the commit, the affected function, the impact, and a minimal reproduction, such as a Foundry test. Use throwaway keys.
 
 ## Scope
 
